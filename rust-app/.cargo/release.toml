@@ -40,7 +40,8 @@ rustflags = [
   "-Z", "virtual-function-elimination",
   "-Z", "location-detail=none",
   "-Z", "split-lto-unit",
-  "-Z", "fmt-debug=none"
+  "-Z", "fmt-debug=none",
+  "-Z", "plt=no"
 ]
 
 [target.x86_64-unknown-linux-gnu.env]
