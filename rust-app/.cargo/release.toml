@@ -35,6 +35,8 @@ rustflags = [
   "-C", "link-arg=-Wl,--build-id=none",
   "-C", "link-arg=-Wl,--as-needed",
   "-C", "link-arg=-Wl,--exclude-libs=ALL",
+  "-C", "link-arg=-nostdlib++",
+  "-L", "native=stub-libs",
   "-Z", "virtual-function-elimination",
   "-Z", "location-detail=none",
   "-Z", "split-lto-unit",

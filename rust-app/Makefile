@@ -3,7 +3,8 @@ OPT_FLAGS = -Oz -flto=full -DNDEBUG -fdata-sections -ffunction-sections \
             -fno-unwind-tables -fno-asynchronous-unwind-tables \
             -fno-semantic-interposition -fomit-frame-pointer -fno-rtti \
             -fmerge-all-constants -fno-exceptions -fsplit-lto-unit \
-            -fwhole-program-vtables -fvirtual-function-elimination
+            -fwhole-program-vtables -fvirtual-function-elimination \
+						-fno-threadsafe-statics -fno-use-cxa-atexit
 
 TARGET_BIN = ./target/x86_64-unknown-linux-gnu/release/delta_ttk
 

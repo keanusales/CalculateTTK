@@ -1,6 +1,7 @@
 # Arquivos de compilação e artefatos gerados
-/vendor/
-/target/
+stub-libs/
+vendor/
+target/
 *.ico
 *.png
 *.svg
