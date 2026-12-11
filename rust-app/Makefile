@@ -1,7 +1,7 @@
 OPT_FLAGS = -Oz -flto=full -DNDEBUG -fdata-sections -ffunction-sections \
             -fvisibility=hidden -fvisibility-inlines-hidden -fno-plt \
             -fno-unwind-tables -fno-asynchronous-unwind-tables \
-            -fno-semantic-interposition -fomit-frame-pointer \
+            -fno-semantic-interposition -fomit-frame-pointer -fno-rtti \
             -fmerge-all-constants -fno-exceptions -fsplit-lto-unit \
             -fwhole-program-vtables -fvirtual-function-elimination
 

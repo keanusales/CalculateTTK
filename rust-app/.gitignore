@@ -1,4 +1,5 @@
 # Arquivos de compilação e artefatos gerados
+/vendor/
 /target/
 *.ico
 *.png

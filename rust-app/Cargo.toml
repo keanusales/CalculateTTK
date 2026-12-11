@@ -1,5 +1,13 @@
 cargo-features = ["panic-immediate-abort"]
 
+[patch.crates-io]
+fltk = {
+  path = "vendor/fltk-1.5.24"
+}
+fltk-sys = {
+  path = "vendor/fltk-sys-1.5.24"
+}
+
 [package]
 name = "delta_ttk"
 version = "1.0.0"
