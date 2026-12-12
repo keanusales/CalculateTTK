@@ -8,22 +8,6 @@ use fltk::{
 use std::array::from_fn;
 use regex_lite::Regex;
 
-#[cfg(target_os = "linux")]
-core::arch::global_asm!(
-  ".pushsection .text.unlikely,\"ax\",@progbits",
-  ".globl _ZN9__gnu_cxx27__verbose_terminate_handlerEv",
-  ".type _ZN9__gnu_cxx27__verbose_terminate_handlerEv, @function",
-  "_ZN9__gnu_cxx27__verbose_terminate_handlerEv:",
-  ".globl __cxa_pure_virtual",
-  ".type __cxa_pure_virtual, @function",
-  "__cxa_pure_virtual:",
-  ".globl __cxa_deleted_virtual",
-  ".type __cxa_deleted_virtual, @function",
-  "__cxa_deleted_virtual:",
-  "  ud2",
-  ".popsection",
-);
-
 const PARTS_LEN: usize = 7;
 const PAD_A: i32 = 10;
 const ROW_H: i32 = 25;
